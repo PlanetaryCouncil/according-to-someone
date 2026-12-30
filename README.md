@@ -14,4 +14,4 @@ Something wrong or unfair? [Open an issue](https://github.com/PlanetaryCouncil/a
 
 ## Deploy
 
-The site is static, in `public/`. Deploy it to Cloudflare with `npx wrangler deploy`.
+The site is static, in `public/`, and `worker.js` serves it. Deploy it to Cloudflare with `npx wrangler deploy`.
