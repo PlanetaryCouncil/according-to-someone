@@ -10,7 +10,7 @@ Website: https://accordingtosomeone.planetarycouncil.org
 
 ## Corrections
 
-Something wrong or unfair? [Open an issue](https://github.com/PlanetaryCouncil/according-to-someone/issues). Please don't post private information: issues are public.
+Something wrong or unfair? Email PlanetaryCouncil@protonmail.com, or [open an issue](https://github.com/PlanetaryCouncil/according-to-someone/issues). Please don't post private information: issues are public.
 
 ## Deploy
 

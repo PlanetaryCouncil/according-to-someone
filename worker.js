@@ -3,6 +3,8 @@ import html from "./public/index.html";
 import list from "./public/list.webp";
 import atlas from "./public/atlas.webp";
 import poster from "./public/poster.webp";
+import icecube from "./public/icecube.webp";
+import towers from "./public/towers.webp";
 import preview from "./public/preview.jpg";
 import font from "./public/figtree.woff2";
 import fontExt from "./public/figtree-ext.woff2";
@@ -12,6 +14,8 @@ const files = {
   "/list.webp": [list, "image/webp", 86400],
   "/atlas.webp": [atlas, "image/webp", 86400],
   "/poster.webp": [poster, "image/webp", 86400],
+  "/icecube.webp": [icecube, "image/webp", 86400],
+  "/towers.webp": [towers, "image/webp", 86400],
   "/preview.jpg": [preview, "image/jpeg", 86400],
   "/figtree.woff2": [font, "font/woff2", 86400],
   "/figtree-ext.woff2": [fontExt, "font/woff2", 86400],
