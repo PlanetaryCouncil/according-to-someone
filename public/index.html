@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>The CO₂ list</title>
-<meta name="claude:search" content="An article and searchable list about a public web page of PhD scientists said to agree that more CO2 would be better for the planet. Readers see quotes, a chart of fields, corrections, and can search all 243 names. Cream paper, teal and black.">
+<meta name="claude:search" content="An article and searchable list about a public web page of PhD scientists said to agree that more CO2 would be better for the planet. Readers see a statement by Planetary Council, quotes, corrections, and can search all 243 names. Cream paper, teal and black.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="One public list says its scientists agree that more CO₂ would be better for the planet. We checked who is on it, and what some of them have said.">
 <meta property="og:type" content="article"><meta property="og:title" content="The CO₂ list: What did the scientists actually say?">
@@ -25,6 +25,12 @@ a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0085
 header{padding-block:clamp(28px,4vw,56px)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero img{width:100%;height:auto;display:block;mask:linear-gradient(90deg,#0000,#000 7%,#000 93%,#0000),linear-gradient(#0000,#000 7%,#000 93%,#0000);mask-composite:intersect}
+.top{background:#02060e;color:#fff;overflow:hidden} .top a{text-decoration-color:#82edd7}
+.stand{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
+.stand h2{font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-.035em;margin-bottom:22px}
+.stand p{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:36em} .stand .who{color:#82edd7;font-weight:700}
+.stand .go{display:inline-block;background:#82edd7;color:#02060e;font-weight:800;text-decoration:none;padding:13px 20px;margin-top:6px}
+.stand img{display:block;width:100%;max-width:520px;height:auto;margin-inline:auto}
 .kick{font-weight:800;color:var(--teal);font-size:21px;margin-bottom:12px}
 .lede{font-size:clamp(18px,1.8vw,21px);line-height:1.45;max-width:34em}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
@@ -32,12 +38,8 @@ header{padding-block:clamp(28px,4vw,56px)}
 .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-block:32px}
 figure{margin:0} blockquote{margin:0 0 14px;font-size:clamp(22px,2.5vw,31px);line-height:1.2;font-weight:700;letter-spacing:-.015em}
 figcaption{font-size:16px;color:#d5ece7} .say a{text-decoration-color:var(--mark)}
-.bars{list-style:none;margin:0;padding:0}
-.bars li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 2.2em;gap:12px;align-items:center;padding:7px 0;font-size:16px}
-.bars i{display:block;height:22px;background:#c5b195} .bars b{text-align:end;font-variant-numeric:tabular-nums}
-.bars .hit{font-weight:800} .bars .hit i{background:#00857a}
 .pale{background:var(--pale)} .fixes{padding:0;margin:0;list-style:none} .fixes li{padding:12px 0;border-top:1px solid #cdb99c}
-.simpson{background:var(--mark)} .simpson blockquote{max-width:32em} .stand p{font-size:clamp(19px,2vw,24px);line-height:1.42;max-width:40em}
+.simpson{background:var(--mark)} .simpson blockquote{max-width:32em}
 .tools{display:flex;flex-wrap:wrap;gap:12px;margin-block:20px 10px}
 .tools label{flex:1 1 240px;font-weight:700;font-size:15px}
 input,select{display:block;width:100%;height:48px;margin-top:6px;padding:0 12px;font:16px Figtree,system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:0}
@@ -46,24 +48,24 @@ input,select{display:block;width:100%;height:48px;margin-top:6px;padding:0 12px;
 h3{font-size:17px;line-height:1.25;margin:0 0 3px} .names p{font-size:15px;line-height:1.4;margin:0} .names .note{margin-top:7px;padding:7px 9px;background:#d9ece6}
 footer{background:var(--ink);color:#fff} footer p{max-width:70ch}
 @media(max-width:1000px){.names{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.hero,.two,.qs,.names{grid-template-columns:minmax(0,1fr)}.bars li{grid-template-columns:minmax(0,1fr) 2.2em;gap:3px 10px}.bars span{grid-column:1/-1}}
+@media(max-width:680px){.stand,.hero,.two,.qs,.names{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
+<section class="top"><div class="stand"><div><p class="who">Mars Robertson, representing Planetary Council, believes:</p>
+<h2>Climate change is a threat multiplier</h2>
+<p>It makes other dangers worse, and it affects everyone on this planet.</p>
+<p>It is also true that CO₂ is good for plants, for example in a greenhouse, where everything else is controlled. But a planet is not a greenhouse. The climate is sensitive and fragile, full of interconnected systems that depend on each other.</p>
+<p>We are getting better at understanding it. For now, we are mapping it as a complex adaptive system: many parts that keep reacting to one another.</p>
+<a class="go" href="https://planetarycouncil.github.io/tippingpoints/">Explore the Earth Atlas</a></div>
+<a href="https://planetarycouncil.github.io/tippingpoints/"><img src="atlas.webp" width="1000" height="1000" alt="The Earth Atlas: a globe showing Atlantic Ocean currents and markers on climate systems, from Greenland to the Amazon."></a></div></section>
 <header><div class="hero"><div><p class="kick">The CO₂ list</p><h1>What did the scientists actually say?</h1>
 <p class="lede">A resource for analysing a list published by David Siegel. His page names 243 people as PhD scientists and says they agree that “More CO2 would be better for humans and the planet”. We looked at who they are, and at what some of them have said in their own words.</p></div>
 <img src="list.webp" width="919" height="840" alt="A magnifying glass showing the Earth and a quotation mark, held over a list of anonymous silhouettes."></div></header>
 <main>
-<section class="simpson stand"><h2>Where we stand</h2>
-<p>Mars Robertson, representing Planetary Council, believes that climate change is a threat multiplier: it makes other dangers worse, and it affects everyone on this planet.</p>
-<p>It is also true that CO₂ is good for plants, above all in a greenhouse, where everything else is controlled. But a planet is not a greenhouse. It is full of sensitive interdependencies, and nobody controls them all.</p></section>
 <section class="pale"><div class="txt"><h2>This is about a list, not a verdict on the people</h2>
 <p>David Siegel runs <a href="https://climatecurious.com/scientists/">the page</a>, which is headed “Climate scientists”, and <a href="https://x.com/PullNews/status/2137646003679334625">promoted it on X</a> on 28 December 2026.</p>
 <p>Being on it doesn’t tell you what someone believes, or whether they were asked. Many have long and distinguished careers. We are not calling the people on it climate change deniers. Mistakes in the list are the list’s, not theirs.</p></div></section>
 <section class="say"><h2>One list, more than one view</h2><p>The page gives everyone the same position and links no statement from any of them. So we looked up four of the better-known names.</p>
 <div class="qs"><figure><blockquote>In my opinion, there is no real climate crisis.</blockquote><figcaption><strong>John Clauser</strong><br>Nobel laureate in physics, 2023 <a href="https://co2coalition.org/publications/nobel-laureate-john-clauser-elected-to-co2-coalition-board-of-directors/">Source</a></figcaption></figure><figure><blockquote>Global warming is real. It is also – so far – mostly beneficial.</blockquote><figcaption><strong>Matt Ridley</strong><br>Science writer, 2022 <a href="https://www.spiked-online.com/2022/02/15/why-global-warming-is-good-for-us/">Source</a></figcaption></figure><figure><blockquote>There is no Climate Emergency. Yes, irregular warming is occurring. Yes, it is at least partly due to human greenhouse gas emissions.</blockquote><figcaption><strong>Roy Spencer</strong><br>Meteorologist, 2021 <a href="https://www.drroyspencer.com/2021/04/an-earth-day-reminder-global-warming-is-only-50-of-what-models-predict/">Source</a></figcaption></figure><figure><blockquote>…a challenge humanity must confront.</blockquote><figcaption><strong>Bjørn Lomborg</strong><br>Political scientist, on global warming, 2010. He has also argued against drastic cuts in emissions. <a href="https://www.theguardian.com/environment/2010/aug/30/bjorn-lomborg-climate-change-u-turn">Source</a></figcaption></figure></div><p>Some of this fits the list well. Some doesn’t. These are four people out of 243, chosen because their words are easy to find, so they don’t stand for the rest.</p></section>
-<section><div class="two"><div><h2>24 of 243 are listed in a climate or weather field</h2>
-<p>That is 10%. The fields are the ones the page gives. The sorting is ours.</p>
-<p>It undercounts expertise. Richard Lindzen’s doctorate is in applied mathematics, and he was a professor of atmospheric sciences at MIT. A degree in another field doesn’t make someone wrong. It does mean “PhD scientist” and “climate scientist” are different things.</p></div>
-<ul class="bars"><li><span>Physics and astronomy</span><i style="width:100.0%"></i><b>59</b></li><li><span>Earth, ocean and geography</span><i style="width:78.0%"></i><b>46</b></li><li><span>Engineering</span><i style="width:50.8%"></i><b>30</b></li><li><span>Chemistry</span><i style="width:50.8%"></i><b>30</b></li><li><span>Biology, ecology and agriculture</span><i style="width:47.5%"></i><b>28</b></li><li class=hit><span>Climate, weather and atmosphere</span><i style="width:40.7%"></i><b>24</b></li><li><span>Economics, politics and humanities</span><i style="width:37.3%"></i><b>22</b></li><li><span>Maths, statistics and computing</span><i style="width:5.1%"></i><b>3</b></li><li><span>Unclear</span><i style="width:1.7%"></i><b>1</b></li></ul></div></section>
 <section class="pale"><div class="two"><div><h2>What is wrong on the page</h2>
 <p>The page says of its entries: “I have validated their credentials.” We found six where the doctorate details are wrong. We have not checked every entry.</p>
 <p>At least ten people on it have died without the page saying so.</p>
