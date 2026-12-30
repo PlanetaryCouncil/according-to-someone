@@ -15,8 +15,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-section,header,footer{padding:clamp(36px,6vw,80px) max(5vw,18px)}
-section>*,header>*,footer>*{max-width:1180px;margin-inline:auto}
+section,header,footer{padding:clamp(36px,6vw,80px) max(5vw,18px,(100% - 1180px)/2)}
 h1{font-size:clamp(38px,6.2vw,76px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 20px;text-wrap:balance}
 h2{font-size:clamp(28px,3.6vw,44px);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin-block:0 18px;text-wrap:balance}
 p{margin-block:0 16px} .txt>p,.txt>ul{max-width:66ch}
@@ -38,21 +37,24 @@ figcaption{font-size:16px;color:#d5ece7} .say a{text-decoration-color:var(--mark
 .bars i{display:block;height:22px;background:#c5b195} .bars b{text-align:end;font-variant-numeric:tabular-nums}
 .bars .hit{font-weight:800} .bars .hit i{background:#00857a}
 .pale{background:var(--pale)} .fixes{padding:0;margin:0;list-style:none} .fixes li{padding:12px 0;border-top:1px solid #cdb99c}
-.simpson{background:var(--mark)} .simpson blockquote{max-width:32em}
+.simpson{background:var(--mark)} .simpson blockquote{max-width:32em} .stand p{font-size:clamp(19px,2vw,24px);line-height:1.42;max-width:40em}
 .tools{display:flex;flex-wrap:wrap;gap:12px;margin-block:20px 10px}
 .tools label{flex:1 1 240px;font-weight:700;font-size:15px}
 input,select{display:block;width:100%;height:48px;margin-top:6px;padding:0 12px;font:16px Figtree,system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:0}
 .names{list-style:none;padding:0;margin-block:8px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
 .names li{border-top:1px solid #cdb99c;padding:12px 0;overflow-wrap:anywhere} .names [hidden]{display:none}
 h3{font-size:17px;line-height:1.25;margin:0 0 3px} .names p{font-size:15px;line-height:1.4;margin:0} .names .note{margin-top:7px;padding:7px 9px;background:#d9ece6}
-footer{background:var(--ink);color:#fff} footer p{padding-right:max(0px,100% - 70ch)}
+footer{background:var(--ink);color:#fff} footer p{max-width:70ch}
 @media(max-width:1000px){.names{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.hero,.two,.qs,.names{grid-template-columns:minmax(0,1fr)}.bars li{grid-template-columns:minmax(0,1fr) 2.2em;gap:3px 10px}.bars span{grid-column:1/-1}}
 </style></head><body>
 <header><div class="hero"><div><p class="kick">The CO₂ list</p><h1>What did the scientists actually say?</h1>
-<p class="lede">A public web page names 243 people as PhD scientists. Its author says they agree that “More CO2 would be better for humans and the planet”. We looked at who they are, and at what some of them have said in their own words.</p></div>
+<p class="lede">A resource for analysing a list published by David Siegel. His page names 243 people as PhD scientists and says they agree that “More CO2 would be better for humans and the planet”. We looked at who they are, and at what some of them have said in their own words.</p></div>
 <img src="list.webp" width="919" height="840" alt="A magnifying glass showing the Earth and a quotation mark, held over a list of anonymous silhouettes."></div></header>
 <main>
+<section class="simpson stand"><h2>Where we stand</h2>
+<p>Mars Robertson, representing Planetary Council, believes that climate change is a threat multiplier: it makes other dangers worse, and it affects everyone on this planet.</p>
+<p>It is also true that CO₂ is good for plants, above all in a greenhouse, where everything else is controlled. But a planet is not a greenhouse. It is full of sensitive interdependencies, and nobody controls them all.</p></section>
 <section class="pale"><div class="txt"><h2>This is about a list, not a verdict on the people</h2>
 <p>David Siegel runs <a href="https://climatecurious.com/scientists/">the page</a>, which is headed “Climate scientists”, and <a href="https://x.com/PullNews/status/2137646003679334625">promoted it on X</a> on 28 December 2026.</p>
 <p>Being on it doesn’t tell you what someone believes, or whether they were asked. Many have long and distinguished careers. We are not calling the people on it climate change deniers. Mistakes in the list are the list’s, not theirs.</p></div></section>
